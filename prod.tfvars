@@ -1,0 +1,9 @@
+environment          = "prod"
+vpc_cidr             = "10.2.0.0/16"
+public_subnet_cidrs  = ["10.2.1.0/24", "10.2.2.0/24"]
+private_subnet_cidrs = ["10.2.11.0/24", "10.2.12.0/24"]
+instances_per_subnet = 2
+ami_id               = "ami-05b026c6eac63e77b"
+region        = "eu-north-1"
+azs           = ["eu-north-1a", "eu-north-1b"]
+instance_type = "t3.micro"
